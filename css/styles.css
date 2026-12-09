@@ -1,3 +1,6 @@
+* {
+    color: #FFFFFF;
+}
 body { 
     background-color: #0D121C;
 
@@ -5,4 +8,31 @@ body {
 
 footer {
     --color-footer: #1E293B
+}
+
+.carousel {
+    display: flex;
+    overflow-x:auto;
+    scroll-snap-type: x mandatory;
+}
+
+.testimony {
+    background-color: #1C2333;
+}
+
+footer {
+    background-color: #1E293B;
+}
+
+.IconBtn {
+    background-color: #D6F98A ;
+    color: #0D121C;
+}
+
+.round {
+    border-radius: 50%;
+}
+
+p {
+    color: #8A93A6;
 }

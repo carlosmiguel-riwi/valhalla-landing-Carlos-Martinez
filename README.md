@@ -7,3 +7,6 @@
 ## Se añade la informacion a assets
 Iconos son agregados
 Imagenes son agregados
+
+
+## Se añaden estilos
