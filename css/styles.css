@@ -1,5 +1,6 @@
 * {
     color: #FFFFFF;
+    padding: 0.5rem;
 }
 body { 
     background-color: #0D121C;
@@ -34,5 +35,22 @@ footer {
 }
 
 p {
+    font-size: large;
     color: #8A93A6;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+.icon {
+    width: 5rem;
+    height: auto;
+    border-radius: 50%;
+}
+
+ul {
+    list-style: none;
+    padding: 0%;
+    margin: 0%;
 }
